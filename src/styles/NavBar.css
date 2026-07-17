@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+.navbar {
+  @apply flex flex-col items-center h-37.5 pt-0 pb-5 pr-8 pl-8 justify-between sticky top-0 z-1000 bg-[#f7f7f7] shadow-lg max-md:pb-0 max-md:h-12 max-md:mt-0;
+}
+.logo {
+  @apply font-[Helvetica,sans-serif] flex items-center gap-2 text-[#ff385c] text-[28px] font-medium; 
+}
+.logo-icon {
+  @apply text-[32px] max-md:hidden;
+}
+.logo p {
+  @apply max-lg:hidden;
+}
+.navbar-center {
+  @apply flex gap-7.5 mt-2 ml-18 max-md:mt-0 max-md:ml-0;
+}
+.nav-btn {
+  @apply font-[Roboto,Helvetica,sans-serif] font-light bg-none border-none text-[14px] text-[#6a6a6a] cursor-pointer relative pt-2.5 pb-2.5 pr-0 pl-0 max-md:pt-1 max-md:pb-0;
+}
+.nav-btn:hover {
+  color: black;
+}
+.nav-btn.active {
+  color: black;
+}
+.nav-btn.active::after {
+  @apply absolute -bottom-1.5 left-0 w-full h-0.5 bg-black;
+  content: "";
+}
+.navbar-right {
+  @apply font-[Roboto,Helvetica,sans-serif] flex items-center gap-2.5 mt-2;
+}
+.host-btn {
+  @apply border-none bg-none p-3 rounded-[50px] cursor-pointer font-semibold items-center max-lg:hidden;
+}
+.globe-btn {
+  @apply flex border-none h-10.5 bg-[#e2e0e0] p-3 rounded-[50px] cursor-pointer font-semibold items-center justify-center max-md:hidden;
+}
+.host-btn:hover,
+.globe-btn:hover {
+  @apply bg-[#868484];
+}
+.navbar-top {
+  @apply w-full h-20 flex justify-between items-center mt-2;
+}
+.icon-btn {
+  @apply flex w-10.5 h-10.5 border-none rounded-[50%] bg-[#e2e0e0] cursor-pointer text-base items-center justify-center max-md:hidden;
+}
+.icon-btn:hover {
+  @apply bg-[#868484];
+}
+.search-container {
+  @apply flex justify-center w-full mt-3.75 max-md:hidden;
+}
+.search-pill {
+  @apply font-[Roboto,Helvetica,sans-serif] flex items-center bg-white border border-solid border-[#dddddd] rounded-[999px] p-0 max-md:hidden;
+}
+.search-item {
+  @apply font-[Roboto,Helvetica,sans-serif] flex flex-col pt-3 pb-3 pr-16 pl-7 rounded-[999px];
+}
+.search-item:hover {
+  @apply bg-[#dddddd] transition-colors; 
+}
+.label {
+  @apply text-xs font-semibold;
+}
+.value {
+  @apply text-sm text-[#717171];
+}
+.divider {
+  @apply w-0.25 h-8 bg-[#dddddd];
+}
+.search-btn {
+  @apply flex w-12 h-12 border-none rounded-[50%] bg-[#ff385c] text-white cursor-pointer text-base items-center justify-center mr-2;
+}
+.guests {
+  @apply min-w-45;
+}
+.menu {
+    @apply absolute top-16 right-3 w-42 bg-white rounded-2xl shadow-lg border border-gray-200 z-50;
+}
+.menu-item {
+    @apply px-3 py-3 text-sm rounded-t-2xl text-gray-700 cursor-pointer hover:bg-gray-100 transition-colors flex;
+}
+.menu-item-2 {
+    @apply px-3 py-1 text-sm text-black cursor-pointer hover:bg-gray-100 transition-colors;
+}
+.menu-item-3 {
+    @apply px-3 py-3 text-sm rounded-b-2xl text-gray-700 cursor-pointer hover:bg-gray-100  transition-colors;
+}

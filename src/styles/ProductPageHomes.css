@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+.product-page-section {
+    @apply font-[Roboto,Helvetica,sans-serif] max-w-7xl mx-auto px-10 py-8;
+}
+.product-title {
+    @apply text-3xl font-semibold mb-2;
+}
+.image-grid {
+    @apply grid grid-cols-4 grid-rows-2 gap-2 h-125 rounded-2xl overflow-hidden mb-10;
+}
+.featured-img {
+    @apply col-span-2 row-span-2 object-cover w-full h-full;
+}
+.other-img {
+    @apply object-cover w-full h-full;
+}
+.content-section {
+    @apply font-[Roboto,Helvetica,sans-serif] grid grid-cols-3 gap-16;
+}
+.product-loc {
+    @apply text-2xl font-medium;
+}
+.room-detail {
+    @apply mt-2 text-gray-600;
+}
+.rating-reviews {
+    @apply flex text-sm mt-2 mb-5;
+}
+.host-disc {
+    @apply text-black font-medium leading-7;
+}
+.amenities-heading {
+    @apply text-xl font-semibold mb-4;
+}
+.amenities-disc {
+    @apply grid grid-cols-2 gap-4;
+}
+.item-list {
+    @apply flex items-center gap-3;
+}
+.booking-card {
+    @apply font-[Roboto,Helvetica,sans-serif] sticky top-24 h-fit rounded-2xl shadow-2xl p-6;
+}
+.price-bc {
+    @apply text-2xl font-semibold;
+}
+.entry-box {
+    @apply border rounded-xl mt-6 overflow-hidden hover:cursor-pointer;
+}
+.upper-box {
+    @apply grid grid-cols-2;
+}
+.lower-box {
+    @apply border-t p-3;
+}
+.rsv-btn {
+    @apply w-full bg-rose-500 hover:bg-rose-600 hover:cursor-pointer text-white py-3 rounded-3xl mt-6 font-semibold;
+}
+.chrg-txt {
+    @apply text-center text-sm mt-4 text-gray-500;
+}

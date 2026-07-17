@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+.exp-section {
+    @apply max-w-[1500px] mx-auto px-8 py-10;
+}
+.top-display {
+    @apply grid grid-cols-[2fr_1fr] gap-10;
+}
+.exp-image-grid {
+    @apply grid grid-cols-2 gap-2 h-[500px];
+}
+.image-property {
+    @apply w-full h-full object-cover rounded-3xl;
+}
+.right-info {
+    @apply flex flex-col justify-center items-center;
+}
+.exp-title {
+    @apply text-5xl font-semibold leading-tight;
+}
+.exp-subtitle {
+    @apply text-gray-600 text-xl mt-6;
+}
+.subsubtitle {
+    @apply mt-10 text-gray-500;
+}
+.icons {
+    @apply mt-8 flex gap-6 text-2xl;
+}
+.exp-content-section {
+    @apply grid grid-cols-[2fr_1fr] gap-20 mt-90;
+}
+.left-title {
+    @apply text-4xl font-semibold mb-8;
+}
+.exp-disc {
+    @apply text-2xl text-gray-700 leading-relaxed mb-16;
+}
+.exp-booking-card {
+    @apply sticky top-24 self-start;
+}
+.show-btn {
+    @apply bg-[#FF385C] text-white px-8 py-4 rounded-full font-semibold;
+}

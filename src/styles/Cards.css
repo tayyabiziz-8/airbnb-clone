@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+.card-section {
+    @apply pt-5 pb-5 pr-15 pl-15 max-md:pr-5 max-md:pl-5;
+}
+.section-header {
+    @apply font-[Roboto,Helvetica,sans-serif] flex items-center gap-3 mb-3 max-md:justify-between pt-5;
+}
+.section-header h2 {
+    @apply text-xl font-semibold;
+}
+.card-carousel {
+    @apply flex gap-5 overflow-x-auto scroll-smooth pb-2.5;
+}
+.card-carousel::-webkit-scrollbar {
+    @apply hidden;
+}
+.card-card {
+    @apply flex-[0_0_180px] cursor-pointer;
+}
+.image-wrapper {
+    @apply relative;
+}
+.image-wrapper img {
+    @apply w-45 h-45 object-cover rounded-3xl;
+}
+.heart {
+    @apply absolute top-2 right-3 text-[28px] text-white;
+}
+.heart:hover {
+    @apply scale-110;
+}
+.heart.filled {
+    @apply text-red-500;
+}
+.card-card h3 {
+    @apply font-[Roboto,Helvetica,sans-serif] mt-3 mb-1 text-[15px] font-medium;
+}
+.details {
+    @apply font-[Roboto,Helvetica,sans-serif] text-[#717171] text-sm;
+}
+.see-all-card {
+    @apply font-[Arial,Helvetica,sans-serif] flex flex-[0_0_180px] items-center justify-center;
+}
+.see-all-card button {
+    @apply w-30 h-30 rounded-[50%] border border-solid border-[#ddd] bg-white text-lg font-semibold cursor-pointer;
+}
+.see-all-card button:hover {
+    @apply shadow-[0_4px_12px_rgba(0,0,0,0.15)];
+}
+.arrow-btn {
+    @apply flex w-5.5 h-5.5 border-none rounded-[50%] bg-[#e2e0e0] cursor-pointer text-[11px] items-center justify-center;
+}
+.arrow-btn:hover {
+    @apply scale-105 bg-[#b9b8b8];
+}
+.guest-fav-pill {
+    @apply font-[Roboto,Helvetica,sans-serif] absolute top-4 left-4 text-[12px] text-black bg-[#e2e0e0] opacity-85 items-center rounded-[15px] px-2.5 py-1.5 font-semibold z-50;
+}
